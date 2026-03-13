@@ -1,12 +1,18 @@
 # Kwabena Okyere Boakye
 
-📍 London, United Kingdom |  
+📍 London, United Kingdom   
 [LinkedIn](https://www.linkedin.com/in/kwabena-okyere-boakye)
+https://kwabenaokyereboakye.com
 
 ---
 
 ## 👋 About Me
-Hi, I'm **Kwabena**, a results-driven **DevOps Engineer** with 3+ years of experience automating, optimizing, and scaling cloud infrastructure and CI/CD pipelines across **AWS, Azure, and GCP**. I specialize in **Docker, Kubernetes, Terraform, and GitHub Actions**, building resilient systems, improving developer workflows, and implementing **Infrastructure as Code (IaC)** for faster, secure, and cost-optimized deployments.
+I help enterprise customers get real value from the cloud —from the first integration through to long-term adoption and growth.
+
+
+With 8+ years of experience spanning cloud architecture, SRE, and enterprise account management, I sit at the intersection of technical depth and commercial acumen. I've spent my career as the person customers call when things are complex — whether that's designing a highly available EKS platform, guiding a workload migration, or owning an executive relationship through a critical incident.
+
+My background combines hands-on cloud engineering (AWS, GCP, Azure | Terraform, Kubernetes, Docker) with an MBA and a track record of growing accounts, building trust with C-level stakeholders, and translating technical complexity into business outcomes.
 
 ---
 ## 🛠️ My Tech Stack
@@ -29,33 +35,23 @@ Hi, I'm **Kwabena**, a results-driven **DevOps Engineer** with 3+ years of exper
 
 ## 💼 Professional Experience
 
-### **JOMACS Group** — DevOps Engineer (Remote)  
-*Calgary, Canada | March 2023 – Present*  
-- Automated **CI/CD pipelines** using GitHub Actions, reducing manual deployment errors by 90% and achieving 50% faster releases.  
-- Containerized 20+ microservices with Docker, orchestrated via **Amazon EKS**, reducing rollout downtime by 40%.  
-- Implemented **IaC with Terraform** for AWS (EC2, S3, RDS, Elastic Beanstalk), cutting provisioning time by 70%.  
-- Configured monitoring with **CloudWatch and CloudTrail**, reducing mean time to detection (MTTD) by 35%.  
+Technical Account Manager  |  JOMACS Group (Remote)	March 2023 – Present
+•	Led on-premises to cloud migration programmes for strategic customers — conducting workload assessments, dependency mapping, and defining phased migration plans with clear milestones, rollback strategies, and cutover procedures that minimised risk and downtime.
+•	Served as a trusted technical advisor across the cloud transformation lifecycle, guiding customers through architecture, security hardening, cost optimisation, and operational best practices.
+•	Conducted cloud skills gap assessments for customer engineering teams, identifying capability shortfalls and recommending targeted enablement programmes that accelerated team self-sufficiency and reduced ongoing support dependency.
+•	Drove cloud cost optimisation across customer environments through rightsizing, reserved capacity planning, and architecture reviews — reducing infrastructure spend by up to 30% while maintaining performance and reliability targets.
+•	Implemented automated IAM and security baselines, achieving zero critical findings in internal audits, and introduced centralised observability frameworks (Prometheus, Grafana, CloudWatch), improving mean time to detection by 50%.
 
-### **PARBTECHSOLUTIONS** — Site Reliability Engineer (Remote)  
-*Accra, Ghana | February 2022 – February 2023*  
-- Managed and optimized **Azure infrastructure**, ensuring high availability and reliability.  
-- Built **CI/CD pipelines** with Azure DevOps, Git, and Octopus Deploy, automating deployments.  
-- Automated provisioning with Terraform, ARM Templates, Azure CLI, and PowerShell.  
-- Maintained Linux and Windows VMs, handling patching, security hardening, and performance tuning.  
+Site Reliability Engineer  |  Parbtech Solutions (Remote)	Feb 2022 – Feb 2023
+•	Managed 24/7 production cloud environments for mission-critical customer workloads under strict SLA targets, serving as the primary technical escalation point.
+•	Led cost-optimisation initiatives, including rightsizing, storage lifecycle policies, and IAM governance, lowering monthly cloud spend by 25% and presenting findings directly to stakeholders.
+•	Implemented proactive monitoring and alerting, reducing high-severity incidents by 40% and supporting performance tuning that increased system capacity by 30% during peak load periods.
+•	Partnered with development and security teams to implement hardened IAM, logging controls, and audit-ready infrastructure — delivering security best practices that improved customer compliance posture and operational visibility.
+•	Automated infrastructure provisioning with Terraform and AWS CLI, cutting manual configuration effort by 65% and building a reusable troubleshooting knowledge base.
 
----
-
-## 📂 Projects
-
-### **Reusable AWS Modules & Deployment**  
-**Technologies:** Terraform, AWS (VPC, EC2, Security Groups), GitHub Actions  
-- Built reusable Terraform modules and automated **multi-environment AWS deployments** via CI/CD.  
-
-### **CI/CD & DevSecOps Node.js Project**  
-**Technologies:** Node.js, Docker, Terraform, GitHub Actions, Checkov, Trivy, SonarCloud, OWASP ZAP  
-- Designed a **Docker-based Node.js CI/CD pipeline** with Terraform IaC and integrated **DevSecOps tools**.  
 
 ---
+
 
 ## 🎓 Education
 - **MBA**, University of South Wales — 2018–2020  
